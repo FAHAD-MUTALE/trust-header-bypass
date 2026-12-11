@@ -1,6 +1,6 @@
 # From 500 subdomains to a header auth bypass, full workflow
 
-This is the complete flow, from a big pile of subhunter output down to a confirmed auth bypass you can report. Use internal-headers.txt and admin-control-plane-paths.txt alongside this.
+This is the complete flow, from a big pile of subfinder output down to a confirmed auth bypass you can report. Use internal-headers.txt and admin-control-plane-paths.txt alongside this.
 
 ## 1. resolve and check what's actually alive
 
